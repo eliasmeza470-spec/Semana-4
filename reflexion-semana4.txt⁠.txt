@@ -1,0 +1,5 @@
+Reflexión - Actividad Semana 4
+
+Durante esta semana de aprendizaje, me enfoqué en comprender la arquitectura básica de un servidor utilizando Node.js y Express. La experiencia de configurar el entorno de trabajo, especialmente al hacerlo desde un dispositivo móvil, representó un reto técnico importante que logré superar al entender que herramientas como el "package.json" pueden estructurarse manualmente cuando no se dispone de una terminal tradicional. 
+
+Aprendí a inicializar un proyecto, declarar las dependencias necesarias y escribir la lógica básica en "server.js" para levantar un servidor local que escuche peticiones en un puerto específico. Ver el mensaje "App started, Yay!" en la consola fue la confirmación visual de que la configuración era correcta. Además, consolidé el proceso de control de versiones y despliegue del código al subir manualmente mis archivos a un repositorio de GitHub. Esta actividad me ha dejado mucho más claro cómo funciona el backend y cómo los distintos archivos de un proyecto interactúan entre sí para hacer que una aplicación web funcione.
